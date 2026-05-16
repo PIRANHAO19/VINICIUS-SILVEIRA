@@ -1,0 +1,8 @@
+{
+  "name": "Elite Sports Store",
+  "description": "Premium sports management system for high-performance sales and inventory control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
